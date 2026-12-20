@@ -1,5 +1,5 @@
 import { rescoreWithOpenEnded } from "@/lib/grade";
-import { badRequest, json, ownerKey, requireViewer } from "@/lib/session";
+import { badRequest, json, ownerKey, requirePack, requireViewer } from "@/lib/session";
 import { getAttempt } from "@/lib/store";
 import { sql } from "@/lib/db";
 import { cleanText } from "@/lib/validate";
@@ -8,21 +8,25 @@ import type { ItemResult } from "@/lib/types";
 export const dynamic = "force-dynamic";
 
 export async function GET(request: Request, context: { params: Promise<{ id: string }> }) {
-  const identity = await requireViewer(request);
-  if (identity instanceof Response) return identity;
+  const viewer = await requireViewer(request);
+  if (viewer instanceof Response) return viewer;
   const { id } = await context.params;
-  const attempt = await getAttempt(ownerKey(identity), id);
+  const attempt = await getAttempt(ownerKey(viewer), id);
   if (!attempt) return json({ error: "Attempt not found." }, 404);
+  const pack = await requirePack(viewer, ownerKey(viewer), attempt.pack_id);
+  if (pack instanceof Response) return pack;
   return json({ attempt: serialize(attempt) });
 }
 
 export async function PATCH(request: Request, context: { params: Promise<{ id: string }> }) {
-  const identity = await requireViewer(request);
-  if (identity instanceof Response) return identity;
-  const owner = ownerKey(identity);
+  const viewer = await requireViewer(request);
+  if (viewer instanceof Response) return viewer;
+  const owner = ownerKey(viewer);
   const { id } = await context.params;
   const attempt = await getAttempt(owner, id);
   if (!attempt) return json({ error: "Attempt not found." }, 404);
+  const pack = await requirePack(viewer, owner, attempt.pack_id);
+  if (pack instanceof Response) return pack;
   const body = (await request.json().catch(() => null)) as {
     openEndedScore?: number;
     openEndedItemId?: string;

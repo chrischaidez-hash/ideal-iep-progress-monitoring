@@ -1,16 +1,18 @@
 import { behaviorGoalSummaries, ensureBehaviorDemo } from "@/lib/behavior";
+import { entitledPackIds } from "@/lib/entitlements";
 import { json, ownerKey, requireViewer } from "@/lib/session";
 import { dashboardRows, listStudents } from "@/lib/store";
 
 export const dynamic = "force-dynamic";
 
 export async function GET(request: Request) {
-  const identity = await requireViewer(request);
-  if (identity instanceof Response) return identity;
-  const owner = ownerKey(identity);
+  const viewer = await requireViewer(request);
+  if (viewer instanceof Response) return viewer;
+  const owner = ownerKey(viewer);
   await ensureBehaviorDemo(owner);
+  const allowed = await entitledPackIds(viewer);
   const [rows, students, behavior] = await Promise.all([
-    dashboardRows(owner),
+    dashboardRows(owner, allowed),
     listStudents(owner),
     behaviorGoalSummaries(owner),
   ]);

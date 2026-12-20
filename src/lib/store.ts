@@ -241,7 +241,7 @@ export async function assignmentProgress(owner: string, assignment: AssignmentRo
   };
 }
 
-export async function dashboardRows(owner: string) {
+export async function dashboardRows(owner: string, allowedPackIds?: Set<string> | "all") {
   const [students, assignments, packs] = await Promise.all([
     listStudents(owner),
     listAssignments(owner),
@@ -251,6 +251,7 @@ export async function dashboardRows(owner: string) {
   const studentMap = new Map(students.map((student) => [student.id, student]));
   const rows = [];
   for (const assignment of assignments) {
+    if (allowedPackIds && allowedPackIds !== "all" && !allowedPackIds.has(assignment.pack_id)) continue;
     const pack = packMap.get(assignment.pack_id) ?? (await getPack(owner, assignment.pack_id));
     const student = studentMap.get(assignment.student_id);
     if (!pack || !student) continue;

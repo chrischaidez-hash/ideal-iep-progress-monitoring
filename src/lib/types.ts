@@ -70,6 +70,10 @@ export type Pack = {
   wave: number;
   source: "builtin" | "custom";
   probes: Probe[];
+  tptId?: string;
+  tptUrl?: string;
+  category?: "iep" | "foundational" | "custom";
+  group?: string;
 };
 
 export type PublicItem = {

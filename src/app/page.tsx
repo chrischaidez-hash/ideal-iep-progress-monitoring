@@ -18,6 +18,8 @@ type PackCard = {
   masteryPercent: number;
   probeCount: number;
   source: string;
+  category?: string;
+  group?: string;
 };
 
 type Student = { id: string; display_code: string };
@@ -43,7 +45,6 @@ const GRADES = ["All", "K", "1", "2", "3", "4", "5", "6", "7", "8", "9", "10"];
 export default function HubPage() {
   const router = useRouter();
   const [packs, setPacks] = useState<PackCard[]>([]);
-  const [wave2, setWave2] = useState<string[]>([]);
   const [students, setStudents] = useState<Student[]>([]);
   const [subject, setSubject] = useState("Reading & ELA");
   const [grade, setGrade] = useState("All");
@@ -56,26 +57,55 @@ export default function HubPage() {
   const [feedbackMode, setFeedbackMode] = useState("review");
   const [error, setError] = useState("");
   const [busy, setBusy] = useState(false);
+  const [ready, setReady] = useState(false);
+  const [authenticated, setAuthenticated] = useState(false);
+  const [role, setRole] = useState<"owner" | "buyer" | null>(null);
+  const [category, setCategory] = useState("all");
 
   useEffect(() => {
-    api<{ students: Student[] }>("/api/students").then((data) => setStudents(data.students)).catch(() => undefined);
-    api<{ packs: PackCard[]; wave2: string[] }>("/api/packs")
-      .then((data) => {
-        setPacks(data.packs);
-        setWave2(data.wave2);
+    api<{ authenticated: boolean; role: "owner" | "buyer" | null }>("/api/me")
+      .then((me) => {
+        setAuthenticated(Boolean(me.authenticated));
+        setRole(me.role);
+        setReady(true);
+        if (!me.authenticated) return;
+        api<{ students: Student[] }>("/api/students").then((data) => setStudents(data.students)).catch(() => undefined);
+        api<{ packs: PackCard[] }>("/api/packs")
+          .then((data) => setPacks(data.packs))
+          .catch((err: Error) => setError(err.message));
       })
-      .catch((err: Error) => setError(err.message));
+      .catch(() => {
+        setAuthenticated(false);
+        setReady(true);
+      });
   }, []);
 
   const shown = useMemo(() => {
     return packs.filter((pack) => {
+      if (category !== "all" && (pack.category ?? "iep") !== category) return false;
       if (pack.domainGroup !== subject && !(subject === "SEL" && pack.domainGroup.toLowerCase().includes("sel"))) return false;
       if (!gradeMatches(pack.gradeBand, grade)) return false;
       if (!query.trim()) return true;
       const hay = `${pack.packId} ${pack.shortTitle} ${pack.skillTarget} ${pack.criteria}`.toLowerCase();
       return hay.includes(query.trim().toLowerCase());
     });
-  }, [packs, subject, grade, query]);
+  }, [packs, subject, grade, query, category]);
+
+  if (!ready) return <p>Loading…</p>;
+  if (!authenticated) {
+    return (
+      <section className="hero">
+        <h1>IDEAL Academy progress tracking</h1>
+        <p className="lede">Teachers Pay Teachers buyers can claim the exact digital tracking items they purchased, then record scores and mastery for those packs only.</p>
+        <div className="actions" style={{ marginTop: 16 }}>
+          <Link className="btn" href="/claim">Claim a TPT purchase</Link>
+          <Link className="btn secondary" href="/login">Buyer sign in</Link>
+          <Link className="btn secondary" href="/signup">Create an account</Link>
+        </div>
+        <p className="privacy">Privacy reminder: use initials, a nickname, or a student code only. Do not store legal names, dates of birth, or school ID numbers.</p>
+      </section>
+    );
+  }
 
   async function showPreview(packId: string) {
     const data = await api<Preview>(`/api/packs/${packId}/preview`);
@@ -112,10 +142,22 @@ export default function HubPage() {
       <section className="hero">
         <h1>Academic Goals & Skills Hub</h1>
         <p className="lede">
-          Browse IEP skills by subject and grade, preview a sample question, then assign baseline or progress monitoring — or start practice with immediate feedback.
+          Browse the IEP progress monitoring packs and foundational skills on your account, preview a sample question, then assign baseline or progress monitoring — or start practice with immediate feedback.
         </p>
         <p className="privacy">Privacy reminder: use initials, a nickname, or a student code only. Do not store legal names, dates of birth, or school ID numbers.</p>
       </section>
+
+      <div className="subject-tabs" role="tablist" aria-label="Catalog">
+        {[
+          { id: "all", label: "All purchased skills" },
+          { id: "iep", label: "IEP Progress Monitoring" },
+          { id: "foundational", label: "Foundational Skills" },
+        ].map((item) => (
+          <button key={item.id} type="button" className={category === item.id ? "active" : ""} onClick={() => setCategory(item.id)}>
+            {item.label}
+          </button>
+        ))}
+      </div>
 
       <div className="subject-tabs" role="tablist" aria-label="Subjects">
         {SUBJECTS.map((item) => (
@@ -141,7 +183,8 @@ export default function HubPage() {
             {students.map((student) => <option key={student.id} value={student.id}>{student.display_code}</option>)}
           </select>
         </label>
-        <Link className="btn secondary" href="/builder">Skill editor and pack builder</Link>
+        {role === "owner" && <Link className="btn secondary" href="/builder">Skill editor and pack builder</Link>}
+        {role === "owner" && <Link className="btn secondary" href="/admin/tpt">TPT Sales Admin</Link>}
         <Link className="btn secondary" href="/students">Student roster</Link>
       </div>
 
@@ -249,8 +292,8 @@ export default function HubPage() {
       )}
 
       <section className="panel" style={{ marginTop: 22 }}>
-        <h2>Queued Wave 2 categories</h2>
-        <ul>{wave2.map((item) => <li key={item}>{item}</li>)}</ul>
+        <h2>Catalog on this account</h2>
+        <p className="lede">{packs.length} skill pack{packs.length === 1 ? "" : "s"} available for progress tracking.</p>
       </section>
     </div>
   );
