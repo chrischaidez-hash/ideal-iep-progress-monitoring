@@ -1,4 +1,5 @@
 import { behaviorGoalSummaries, ensureBehaviorDemo } from "@/lib/behavior";
+import { entitledPackIds } from "@/lib/entitlements";
 import { getPack } from "@/lib/packs";
 import { badRequest, json, ownerKey, requireViewer } from "@/lib/session";
 import {
@@ -13,14 +14,17 @@ import { cleanCode, cleanText } from "@/lib/validate";
 export const dynamic = "force-dynamic";
 
 export async function GET(request: Request, context: { params: Promise<{ id: string }> }) {
-  const identity = await requireViewer(request);
-  if (identity instanceof Response) return identity;
-  const owner = ownerKey(identity);
+  const viewer = await requireViewer(request);
+  if (viewer instanceof Response) return viewer;
+  const owner = ownerKey(viewer);
   const { id } = await context.params;
   const student = await getStudent(owner, id);
   if (!student) return json({ error: "Student not found." }, 404);
   await ensureBehaviorDemo(owner);
-  const assignments = await listAssignments(owner, id);
+  const allowed = await entitledPackIds(viewer);
+  const assignments = (await listAssignments(owner, id)).filter(
+    (assignment) => allowed === "all" || allowed.has(assignment.pack_id),
+  );
   const behaviorGoals = await behaviorGoalSummaries(owner, id);
   const goals = [];
   for (const assignment of assignments) {
@@ -51,22 +55,22 @@ export async function GET(request: Request, context: { params: Promise<{ id: str
 }
 
 export async function PATCH(request: Request, context: { params: Promise<{ id: string }> }) {
-  const identity = await requireViewer(request);
-  if (identity instanceof Response) return identity;
+  const viewer = await requireViewer(request);
+  if (viewer instanceof Response) return viewer;
   const { id } = await context.params;
   const body = (await request.json().catch(() => null)) as { displayCode?: string; notes?: string } | null;
   const displayCode = cleanCode(body?.displayCode);
   if (!displayCode) return badRequest("Enter initials, a nickname, or a student code.");
-  const student = await updateStudent(ownerKey(identity), id, displayCode, cleanText(body?.notes, 500));
+  const student = await updateStudent(ownerKey(viewer), id, displayCode, cleanText(body?.notes, 500));
   if (!student) return json({ error: "Student not found." }, 404);
   return json({ student });
 }
 
 export async function DELETE(request: Request, context: { params: Promise<{ id: string }> }) {
-  const identity = await requireViewer(request);
-  if (identity instanceof Response) return identity;
+  const viewer = await requireViewer(request);
+  if (viewer instanceof Response) return viewer;
   const { id } = await context.params;
-  const ok = await deleteStudent(ownerKey(identity), id);
+  const ok = await deleteStudent(ownerKey(viewer), id);
   if (!ok) return json({ error: "Student not found." }, 404);
   return json({ ok: true });
 }

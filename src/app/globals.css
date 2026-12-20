@@ -271,6 +271,10 @@ table.data th { color: var(--navy); font-size: 0.9rem; }
   background: white;
 }
 .skill-code { border: 0; background: #efe6d4; color: var(--navy); border-radius: 8px; padding: 8px; font-weight: 700; cursor: pointer; }
+.skill-row { grid-template-columns: 120px 1fr auto; }
+.auth-card { max-width: 640px; }
+.stack { display: grid; gap: 12px; margin-top: 16px; }
+.signout { margin-left: 10px; min-height: 36px; padding: 6px 10px; }
 .skill-preview { position: sticky; top: 84px; align-self: start; }
 .sample-question { background: #fbf7ef; border-radius: 12px; padding: 10px 12px; }
 .feedback-card { background: #fffdf8; border: 2px solid var(--navy); border-radius: 16px; padding: 16px; margin-top: 16px; }

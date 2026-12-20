@@ -1,12 +1,12 @@
 import { createProbeSession } from "@/lib/probeSessions";
-import { badRequest, json, ownerKey, requireViewer } from "@/lib/session";
+import { badRequest, json, ownerKey, requirePack, requireViewer } from "@/lib/session";
 import { clampQuestionCount } from "@/lib/sessions";
 
 export const dynamic = "force-dynamic";
 
 export async function POST(request: Request) {
-  const identity = await requireViewer(request);
-  if (identity instanceof Response) return identity;
+  const viewer = await requireViewer(request);
+  if (viewer instanceof Response) return viewer;
   const body = (await request.json().catch(() => null)) as {
     studentId?: string;
     packId?: string;
@@ -15,7 +15,9 @@ export async function POST(request: Request) {
     feedbackMode?: string;
   } | null;
   if (!body?.studentId || !body.packId) return badRequest("Choose a student and a skill.");
-  const result = await createProbeSession(ownerKey(identity), {
+  const pack = await requirePack(viewer, ownerKey(viewer), body.packId);
+  if (pack instanceof Response) return pack;
+  const result = await createProbeSession(ownerKey(viewer), {
     studentId: body.studentId,
     packId: body.packId,
     questionCount: clampQuestionCount(body.questionCount ?? 6),

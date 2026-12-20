@@ -1,21 +1,19 @@
-import { getPack } from "@/lib/packs";
-import { ownerKey, requireViewer } from "@/lib/session";
+import { ownerKey, requirePack, requireViewer } from "@/lib/session";
 import { assignmentProgress, getAssignment, getStudent } from "@/lib/store";
 
 export const dynamic = "force-dynamic";
 
 export async function GET(request: Request, context: { params: Promise<{ id: string }> }) {
-  const identity = await requireViewer(request);
-  if (identity instanceof Response) return identity;
-  const owner = ownerKey(identity);
+  const viewer = await requireViewer(request);
+  if (viewer instanceof Response) return viewer;
+  const owner = ownerKey(viewer);
   const { id } = await context.params;
   const assignment = await getAssignment(owner, id);
   if (!assignment) return new Response("Not found", { status: 404 });
-  const [student, pack] = await Promise.all([
-    getStudent(owner, assignment.student_id),
-    getPack(owner, assignment.pack_id),
-  ]);
-  if (!student || !pack) return new Response("Not found", { status: 404 });
+  const pack = await requirePack(viewer, owner, assignment.pack_id);
+  if (pack instanceof Response) return pack;
+  const student = await getStudent(owner, assignment.student_id);
+  if (!student) return new Response("Not found", { status: 404 });
   const progress = await assignmentProgress(owner, assignment, pack);
   const header = [
     "student_code",

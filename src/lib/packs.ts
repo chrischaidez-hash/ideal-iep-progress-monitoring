@@ -1,16 +1,14 @@
-import wave1 from "../../data/wave1-packs.json";
 import wave2 from "../../data/wave2-queue.json";
+import { builtinCatalogPacks, catalogPackById } from "./catalog";
 import { sql } from "./db";
 import type { Pack, Probe, PublicProbe } from "./types";
-
-const builtinPacks = wave1 as Pack[];
 
 export function wave2Queue(): string[] {
   return wave2 as string[];
 }
 
 export function builtinPackList(): Pack[] {
-  return builtinPacks;
+  return builtinCatalogPacks();
 }
 
 export async function listPacks(owner: string): Promise<Pack[]> {
@@ -18,11 +16,11 @@ export async function listPacks(owner: string): Promise<Pack[]> {
     "select payload from custom_packs where owner_key = $1 order by created_at asc",
     [owner],
   );
-  return [...builtinPacks, ...custom.map((row) => row.payload)];
+  return [...builtinCatalogPacks(), ...custom.map((row) => row.payload)];
 }
 
 export async function getPack(owner: string, packId: string): Promise<Pack | null> {
-  const builtin = builtinPacks.find((pack) => pack.packId === packId);
+  const builtin = catalogPackById(packId);
   if (builtin) return builtin;
   const rows = await sql<{ payload: Pack }>(
     "select payload from custom_packs where owner_key = $1 and pack_id = $2",
@@ -86,6 +84,10 @@ export function packSummary(pack: Pack) {
     wave: pack.wave,
     source: pack.source,
     probeCount: pack.probes.length,
+    tptId: pack.tptId,
+    tptUrl: pack.tptUrl,
+    category: pack.category ?? (pack.source === "custom" ? "custom" : "iep"),
+    group: pack.group,
   };
 }
 

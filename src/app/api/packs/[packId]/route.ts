@@ -1,16 +1,16 @@
-import { getPack, packSummary } from "@/lib/packs";
-import { badRequest, json, ownerKey, requireViewer } from "@/lib/session";
+import { packSummary } from "@/lib/packs";
+import { badRequest, json, ownerKey, requirePack, requireViewer } from "@/lib/session";
 import { listAssignments, listAttempts, latestByProbe, listStudents } from "@/lib/store";
 
 export const dynamic = "force-dynamic";
 
 export async function GET(request: Request, context: { params: Promise<{ packId: string }> }) {
-  const identity = await requireViewer(request);
-  if (identity instanceof Response) return identity;
-  const owner = ownerKey(identity);
+  const viewer = await requireViewer(request);
+  if (viewer instanceof Response) return viewer;
+  const owner = ownerKey(viewer);
   const { packId } = await context.params;
-  const pack = await getPack(owner, packId);
-  if (!pack) return json({ error: "Pack not found." }, 404);
+  const pack = await requirePack(viewer, owner, packId);
+  if (pack instanceof Response) return pack;
 
   const studentId = new URL(request.url).searchParams.get("studentId") ?? "";
   const students = await listStudents(owner);

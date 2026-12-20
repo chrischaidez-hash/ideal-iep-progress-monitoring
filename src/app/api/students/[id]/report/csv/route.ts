@@ -1,4 +1,5 @@
 import { behaviorGoalSummaries, formatBehaviorValue, getBehaviorGoal, listAbc, listBehaviorLogs } from "@/lib/behavior";
+import { entitledPackIds } from "@/lib/entitlements";
 import { getPack } from "@/lib/packs";
 import { ownerKey, requireViewer } from "@/lib/session";
 import { assignmentProgress, getStudent, listAssignments } from "@/lib/store";
@@ -6,17 +7,20 @@ import { assignmentProgress, getStudent, listAssignments } from "@/lib/store";
 export const dynamic = "force-dynamic";
 
 export async function GET(request: Request, context: { params: Promise<{ id: string }> }) {
-  const identity = await requireViewer(request);
-  if (identity instanceof Response) return identity;
-  const owner = ownerKey(identity);
+  const viewer = await requireViewer(request);
+  if (viewer instanceof Response) return viewer;
+  const owner = ownerKey(viewer);
   const { id } = await context.params;
   const student = await getStudent(owner, id);
   if (!student) return new Response("Not found", { status: 404 });
   const scope = new URL(request.url).searchParams.get("scope") || "both";
+  const allowed = await entitledPackIds(viewer);
   const lines = ["section,student_code,goal,phase,date,measure,value,question_count,baseline,notes"];
 
   if (scope !== "behavior") {
-    const assignments = await listAssignments(owner, id);
+    const assignments = (await listAssignments(owner, id)).filter(
+      (assignment) => allowed === "all" || allowed.has(assignment.pack_id),
+    );
     for (const assignment of assignments) {
       const pack = await getPack(owner, assignment.pack_id);
       if (!pack) continue;

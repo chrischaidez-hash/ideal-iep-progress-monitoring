@@ -1,14 +1,13 @@
-import { getPack } from "@/lib/packs";
-import { badRequest, json, ownerKey, requireViewer } from "@/lib/session";
+import { badRequest, json, ownerKey, requirePack, requireViewer } from "@/lib/session";
 import { createAssignment, getStudent } from "@/lib/store";
 import { cleanText } from "@/lib/validate";
 
 export const dynamic = "force-dynamic";
 
 export async function POST(request: Request) {
-  const identity = await requireViewer(request);
-  if (identity instanceof Response) return identity;
-  const owner = ownerKey(identity);
+  const viewer = await requireViewer(request);
+  if (viewer instanceof Response) return viewer;
+  const owner = ownerKey(viewer);
   const body = (await request.json().catch(() => null)) as {
     studentId?: string;
     packId?: string;
@@ -20,8 +19,8 @@ export async function POST(request: Request) {
   if (!body?.studentId || !body.packId) return badRequest("Choose a student and a pack.");
   const student = await getStudent(owner, body.studentId);
   if (!student) return json({ error: "Student not found." }, 404);
-  const pack = await getPack(owner, body.packId);
-  if (!pack) return json({ error: "Pack not found." }, 404);
+  const pack = await requirePack(viewer, owner, body.packId);
+  if (pack instanceof Response) return pack;
   const mastery =
     typeof body.masteryPercent === "number" && body.masteryPercent >= 1 && body.masteryPercent <= 100
       ? body.masteryPercent

@@ -1,5 +1,4 @@
-import { getPack } from "@/lib/packs";
-import { badRequest, json, ownerKey, requireViewer } from "@/lib/session";
+import { badRequest, json, ownerKey, requirePack, requireViewer } from "@/lib/session";
 import { assignmentProgress, deleteAssignment, getAssignment, getStudent } from "@/lib/store";
 import { sql } from "@/lib/db";
 import { cleanText } from "@/lib/validate";
@@ -7,17 +6,16 @@ import { cleanText } from "@/lib/validate";
 export const dynamic = "force-dynamic";
 
 export async function GET(request: Request, context: { params: Promise<{ id: string }> }) {
-  const identity = await requireViewer(request);
-  if (identity instanceof Response) return identity;
-  const owner = ownerKey(identity);
+  const viewer = await requireViewer(request);
+  if (viewer instanceof Response) return viewer;
+  const owner = ownerKey(viewer);
   const { id } = await context.params;
   const assignment = await getAssignment(owner, id);
   if (!assignment) return json({ error: "Assignment not found." }, 404);
-  const [student, pack] = await Promise.all([
-    getStudent(owner, assignment.student_id),
-    getPack(owner, assignment.pack_id),
-  ]);
-  if (!student || !pack) return json({ error: "Assignment is incomplete." }, 404);
+  const pack = await requirePack(viewer, owner, assignment.pack_id);
+  if (pack instanceof Response) return pack;
+  const student = await getStudent(owner, assignment.student_id);
+  if (!student) return json({ error: "Assignment is incomplete." }, 404);
   const progress = await assignmentProgress(owner, assignment, pack);
   return json({
     student: { id: student.id, displayCode: student.display_code },
@@ -48,12 +46,14 @@ export async function GET(request: Request, context: { params: Promise<{ id: str
 }
 
 export async function PATCH(request: Request, context: { params: Promise<{ id: string }> }) {
-  const identity = await requireViewer(request);
-  if (identity instanceof Response) return identity;
-  const owner = ownerKey(identity);
+  const viewer = await requireViewer(request);
+  if (viewer instanceof Response) return viewer;
+  const owner = ownerKey(viewer);
   const { id } = await context.params;
   const assignment = await getAssignment(owner, id);
   if (!assignment) return json({ error: "Assignment not found." }, 404);
+  const pack = await requirePack(viewer, owner, assignment.pack_id);
+  if (pack instanceof Response) return pack;
   const body = (await request.json().catch(() => null)) as { masteryPercent?: number; goalStatement?: string; questionCount?: number; feedbackMode?: string } | null;
   if (body?.masteryPercent !== undefined) {
     const mastery = Number(body.masteryPercent);
@@ -79,10 +79,14 @@ export async function PATCH(request: Request, context: { params: Promise<{ id: s
 }
 
 export async function DELETE(request: Request, context: { params: Promise<{ id: string }> }) {
-  const identity = await requireViewer(request);
-  if (identity instanceof Response) return identity;
+  const viewer = await requireViewer(request);
+  if (viewer instanceof Response) return viewer;
   const { id } = await context.params;
-  const ok = await deleteAssignment(ownerKey(identity), id);
+  const assignment = await getAssignment(ownerKey(viewer), id);
+  if (!assignment) return json({ error: "Assignment not found." }, 404);
+  const pack = await requirePack(viewer, ownerKey(viewer), assignment.pack_id);
+  if (pack instanceof Response) return pack;
+  const ok = await deleteAssignment(ownerKey(viewer), id);
   if (!ok) return json({ error: "Assignment not found." }, 404);
   return json({ ok: true });
 }
