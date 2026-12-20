@@ -19,6 +19,7 @@ export default function ClaimPage() {
   const [orderId, setOrderId] = useState("");
   const [username, setUsername] = useState("");
   const [packId, setPackId] = useState("");
+  const [purchasedAt, setPurchasedAt] = useState("");
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
   const [mode, setMode] = useState<"signup" | "signin">("signup");
@@ -33,7 +34,7 @@ export default function ClaimPage() {
     try {
       const data = await api<{ items: LookupItem[] }>("/api/claim/lookup", {
         method: "POST",
-        body: JSON.stringify({ orderId, username, packId: packId || undefined }),
+        body: JSON.stringify({ orderId, username, packId: packId || undefined, purchasedAt: purchasedAt || undefined }),
       });
       setItems(data.items);
     } catch (err) {
@@ -51,7 +52,7 @@ export default function ClaimPage() {
     try {
       await api("/api/claim", {
         method: "POST",
-        body: JSON.stringify({ orderId, username, packId: packId || undefined, email, password, mode }),
+        body: JSON.stringify({ orderId, username, packId: packId || undefined, purchasedAt: purchasedAt || undefined, email, password, mode }),
       });
       router.push("/");
     } catch (err) {
@@ -63,7 +64,7 @@ export default function ClaimPage() {
   return (
     <section className="hero auth-card">
       <h1>Claim your TPT purchase</h1>
-      <p className="lede">Enter the Teachers Pay Teachers order number and username from your receipt. Guest checkouts can match on the order number and the purchased item.</p>
+      <p className="lede">Enter the Teachers Pay Teachers order number and username from your receipt. Guest checkouts need the order number, the exact purchased product, and the purchase date.</p>
       <form className="stack" onSubmit={lookup}>
         <label className="field">TPT order number
           <input value={orderId} onChange={(event) => setOrderId(event.target.value)} required />
@@ -73,6 +74,9 @@ export default function ClaimPage() {
         </label>
         <label className="field">Purchased item, if this was a guest checkout
           <input value={packId} onChange={(event) => setPackId(event.target.value)} placeholder="PM-01 or FS-18821932" />
+        </label>
+        <label className="field">Purchase date, if this was a guest checkout
+          <input type="date" value={purchasedAt} onChange={(event) => setPurchasedAt(event.target.value)} />
         </label>
         <button className="btn secondary" type="submit" disabled={busy}>Find purchase</button>
       </form>
