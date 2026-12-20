@@ -1,0 +1,408 @@
+{
+  "generated_date": "2026-12-19",
+  "store": "K12 Special Education Services",
+  "total_packs": 15,
+  "total_probes": 150,
+  "standing_rules_verified": {
+    "complete_answer_keys": true,
+    "all_four_question_types_every_probe": [
+      "Multiple Choice",
+      "True/False",
+      "Fill-in-the-Blank",
+      "Open-Ended"
+    ],
+    "ferpa_deidentified": true
+  },
+  "packs": [
+    {
+      "pack_id": "PM-01",
+      "title": "Central Idea IEP Progress Monitoring 10 Probes Data Sheet & Answer Keys Gr 6-10",
+      "domain": "Reading Comprehension",
+      "grade_band": "6-10",
+      "price": 4.5,
+      "multiple_license_discount_pct": 90,
+      "tax_code": "Other Digital Goods - No Physical Media",
+      "subjects": [
+        "Reading Strategies",
+        "Special Education"
+      ],
+      "tags": [
+        "Worksheets",
+        "Printables",
+        "Activities",
+        "Centers",
+        "Other (Special education)"
+      ],
+      "pages": 13,
+      "answer_key": "Included",
+      "description": "Track IEP goal mastery effortlessly with this 10-probe Central Idea & Text Development progress monitoring pack designed for special education, RTI/MTSS, and targeted academic intervention (Grades 6-10). Every single no-prep printable probe includes all four question types\u2014multiple choice, true/false, fill-in-the-blank, and open-ended response\u2014plus a 10-trial IEP data tracking sheet and complete answer keys.\n\nWhat's Included (13 No-Prep Print-Friendly Pages):\n- Page 1: Teacher Directions, De-Identified IEP Goal Template & 10-Probe Data Tracking Sheet\n- Pages 2-11: 10 Distinct, Parallel Progress Monitoring Probes (Probe #1 through Probe #10)\n- Pages 12-13: Complete Answer Keys & Open-Ended Scoring Guides for all 10 probes\n\nSearch Keywords: central idea progress monitoring, IEP reading goals, special education reading comprehension, grades 6-10 RTI MTSS intervention, no-prep worksheets, multiple choice true false fill in the blank open ended, IEP data tracking sheet, answer key included",
+      "pdf_path": "/workspace/iep-progress-monitoring/pdfs/PM-01_central_idea_text_development.pdf",
+      "preview_path": "/workspace/iep-progress-monitoring/previews/PM-01_central_idea_text_development_PREVIEW.pdf",
+      "cover_path": "/workspace/iep-progress-monitoring/covers/PM-01_central_idea_text_development_COVER.png"
+    },
+    {
+      "pack_id": "PM-02",
+      "title": "WH Questions IEP Progress Monitoring 10 Probes Data Sheet & Answer Key Gr 2-5",
+      "domain": "Reading Comprehension",
+      "grade_band": "2-5",
+      "price": 4.5,
+      "multiple_license_discount_pct": 90,
+      "tax_code": "Other Digital Goods - No Physical Media",
+      "subjects": [
+        "Reading Comprehension",
+        "Special Education"
+      ],
+      "tags": [
+        "Worksheets",
+        "Printables",
+        "Activities",
+        "Centers",
+        "Other (Special education)"
+      ],
+      "pages": 13,
+      "answer_key": "Included",
+      "description": "Track IEP goal mastery effortlessly with this 10-probe WH-Questions Reading Comprehension progress monitoring pack designed for special education, RTI/MTSS, and targeted academic intervention (Grades 2-5). Every single no-prep printable probe includes all four question types\u2014multiple choice, true/false, fill-in-the-blank, and open-ended response\u2014plus a 10-trial IEP data tracking sheet and complete answer keys.\n\nWhat's Included (13 No-Prep Print-Friendly Pages):\n- Page 1: Teacher Directions, De-Identified IEP Goal Template & 10-Probe Data Tracking Sheet\n- Pages 2-11: 10 Distinct, Parallel Progress Monitoring Probes (Probe #1 through Probe #10)\n- Pages 12-13: Complete Answer Keys & Open-Ended Scoring Guides for all 10 probes\n\nSearch Keywords: WH questions progress monitoring, who what when where why IEP goals, special education reading comprehension, grades 2-5 intervention, RTI MTSS printables, multiple choice true false fill in the blank open ended, data sheet, answer key",
+      "pdf_path": "/workspace/iep-progress-monitoring/pdfs/PM-02_wh_questions_reading_comprehension.pdf",
+      "preview_path": "/workspace/iep-progress-monitoring/previews/PM-02_wh_questions_reading_comprehension_PREVIEW.pdf",
+      "cover_path": "/workspace/iep-progress-monitoring/covers/PM-02_wh_questions_reading_comprehension_COVER.png"
+    },
+    {
+      "pack_id": "PM-03",
+      "title": "Explicit & Implicit Text Evidence IEP Progress Monitoring 10 Probes Gr 5-9",
+      "domain": "Reading Comprehension",
+      "grade_band": "5-9",
+      "price": 4.5,
+      "multiple_license_discount_pct": 90,
+      "tax_code": "Other Digital Goods - No Physical Media",
+      "subjects": [
+        "Reading Comprehension",
+        "Special Education"
+      ],
+      "tags": [
+        "Worksheets",
+        "Printables",
+        "Activities",
+        "Centers",
+        "Other (Special education)"
+      ],
+      "pages": 13,
+      "answer_key": "Included",
+      "description": "Track IEP goal mastery effortlessly with this 10-probe Explicit & Implicit Text Evidence progress monitoring pack designed for special education, RTI/MTSS, and targeted academic intervention (Grades 5-9). Every single no-prep printable probe includes all four question types\u2014multiple choice, true/false, fill-in-the-blank, and open-ended response\u2014plus a 10-trial IEP data tracking sheet and complete answer keys.\n\nWhat's Included (13 No-Prep Print-Friendly Pages):\n- Page 1: Teacher Directions, De-Identified IEP Goal Template & 10-Probe Data Tracking Sheet\n- Pages 2-11: 10 Distinct, Parallel Progress Monitoring Probes (Probe #1 through Probe #10)\n- Pages 12-13: Complete Answer Keys & Open-Ended Scoring Guides for all 10 probes\n\nSearch Keywords: explicit and implicit text evidence, citing text evidence IEP goals, special education reading progress monitoring, grades 5-9 RTI MTSS, multiple choice true false fill in the blank open ended, data sheet, answer key",
+      "pdf_path": "/workspace/iep-progress-monitoring/pdfs/PM-03_explicit_implicit_text_evidence.pdf",
+      "preview_path": "/workspace/iep-progress-monitoring/previews/PM-03_explicit_implicit_text_evidence_PREVIEW.pdf",
+      "cover_path": "/workspace/iep-progress-monitoring/covers/PM-03_explicit_implicit_text_evidence_COVER.png"
+    },
+    {
+      "pack_id": "PM-04",
+      "title": "Vocabulary Context Clues IEP Progress Monitoring 10 Probes & Answer Key Gr 5-9",
+      "domain": "Reading / Vocabulary",
+      "grade_band": "5-9",
+      "price": 4.5,
+      "multiple_license_discount_pct": 90,
+      "tax_code": "Other Digital Goods - No Physical Media",
+      "subjects": [
+        "Vocabulary",
+        "Special Education"
+      ],
+      "tags": [
+        "Worksheets",
+        "Printables",
+        "Activities",
+        "Centers",
+        "Other (Special education)"
+      ],
+      "pages": 13,
+      "answer_key": "Included",
+      "description": "Track IEP goal mastery effortlessly with this 10-probe Vocabulary & Context Clues progress monitoring pack designed for special education, RTI/MTSS, and targeted academic intervention (Grades 5-9). Every single no-prep printable probe includes all four question types\u2014multiple choice, true/false, fill-in-the-blank, and open-ended response\u2014plus a 10-trial IEP data tracking sheet and complete answer keys.\n\nWhat's Included (13 No-Prep Print-Friendly Pages):\n- Page 1: Teacher Directions, De-Identified IEP Goal Template & 10-Probe Data Tracking Sheet\n- Pages 2-11: 10 Distinct, Parallel Progress Monitoring Probes (Probe #1 through Probe #10)\n- Pages 12-13: Complete Answer Keys & Open-Ended Scoring Guides for all 10 probes\n\nSearch Keywords: vocabulary context clues progress monitoring, IEP vocabulary goals, special education ELA worksheets, grades 5-9 RTI MTSS, multiple choice true false fill in the blank open ended, IEP data sheet, answer key",
+      "pdf_path": "/workspace/iep-progress-monitoring/pdfs/PM-04_vocabulary_context_clues.pdf",
+      "preview_path": "/workspace/iep-progress-monitoring/previews/PM-04_vocabulary_context_clues_PREVIEW.pdf",
+      "cover_path": "/workspace/iep-progress-monitoring/covers/PM-04_vocabulary_context_clues_COVER.png"
+    },
+    {
+      "pack_id": "PM-05",
+      "title": "Character Development Plot & Theme IEP Progress Monitoring 10 Probes Gr 7-10",
+      "domain": "Reading Comprehension",
+      "grade_band": "7-10",
+      "price": 4.5,
+      "multiple_license_discount_pct": 90,
+      "tax_code": "Other Digital Goods - No Physical Media",
+      "subjects": [
+        "Literature",
+        "Special Education"
+      ],
+      "tags": [
+        "Worksheets",
+        "Printables",
+        "Activities",
+        "Centers",
+        "Other (Special education)"
+      ],
+      "pages": 13,
+      "answer_key": "Included",
+      "description": "Track IEP goal mastery effortlessly with this 10-probe Character Development, Plot & Theme progress monitoring pack designed for special education, RTI/MTSS, and targeted academic intervention (Grades 7-10). Every single no-prep printable probe includes all four question types\u2014multiple choice, true/false, fill-in-the-blank, and open-ended response\u2014plus a 10-trial IEP data tracking sheet and complete answer keys.\n\nWhat's Included (13 No-Prep Print-Friendly Pages):\n- Page 1: Teacher Directions, De-Identified IEP Goal Template & 10-Probe Data Tracking Sheet\n- Pages 2-11: 10 Distinct, Parallel Progress Monitoring Probes (Probe #1 through Probe #10)\n- Pages 12-13: Complete Answer Keys & Open-Ended Scoring Guides for all 10 probes\n\nSearch Keywords: character development plot theme progress monitoring, IEP reading goals grades 7-10, special education literature worksheets, RTI MTSS intervention, multiple choice true false fill in the blank open ended, data sheet, answer key",
+      "pdf_path": "/workspace/iep-progress-monitoring/pdfs/PM-05_character_development_plot_theme.pdf",
+      "preview_path": "/workspace/iep-progress-monitoring/previews/PM-05_character_development_plot_theme_PREVIEW.pdf",
+      "cover_path": "/workspace/iep-progress-monitoring/covers/PM-05_character_development_plot_theme_COVER.png"
+    },
+    {
+      "pack_id": "PM-06",
+      "title": "Literal & Inferential Reading IEP Progress Monitoring 10 Probes Gr 6-8",
+      "domain": "Reading Comprehension",
+      "grade_band": "6-8",
+      "price": 4.5,
+      "multiple_license_discount_pct": 90,
+      "tax_code": "Other Digital Goods - No Physical Media",
+      "subjects": [
+        "Reading Comprehension",
+        "Special Education"
+      ],
+      "tags": [
+        "Worksheets",
+        "Printables",
+        "Activities",
+        "Centers",
+        "Other (Special education)"
+      ],
+      "pages": 13,
+      "answer_key": "Included",
+      "description": "Track IEP goal mastery effortlessly with this 10-probe Literal & Inferential Comprehension progress monitoring pack designed for special education, RTI/MTSS, and targeted academic intervention (Grades 6-8). Every single no-prep printable probe includes all four question types\u2014multiple choice, true/false, fill-in-the-blank, and open-ended response\u2014plus a 10-trial IEP data tracking sheet and complete answer keys.\n\nWhat's Included (13 No-Prep Print-Friendly Pages):\n- Page 1: Teacher Directions, De-Identified IEP Goal Template & 10-Probe Data Tracking Sheet\n- Pages 2-11: 10 Distinct, Parallel Progress Monitoring Probes (Probe #1 through Probe #10)\n- Pages 12-13: Complete Answer Keys & Open-Ended Scoring Guides for all 10 probes\n\nSearch Keywords: literal and inferential comprehension progress monitoring, middle school IEP reading goals, grades 6-8 special education, RTI MTSS intervention, multiple choice true false fill in the blank open ended, data sheet, answer key",
+      "pdf_path": "/workspace/iep-progress-monitoring/pdfs/PM-06_literal_inferential_comprehension.pdf",
+      "preview_path": "/workspace/iep-progress-monitoring/previews/PM-06_literal_inferential_comprehension_PREVIEW.pdf",
+      "cover_path": "/workspace/iep-progress-monitoring/covers/PM-06_literal_inferential_comprehension_COVER.png"
+    },
+    {
+      "pack_id": "PM-07",
+      "title": "Main Idea & Key Details IEP Progress Monitoring 10 Probes & Answer Key Gr 3-6",
+      "domain": "Reading Comprehension",
+      "grade_band": "3-6",
+      "price": 4.5,
+      "multiple_license_discount_pct": 90,
+      "tax_code": "Other Digital Goods - No Physical Media",
+      "subjects": [
+        "Reading Strategies",
+        "Special Education"
+      ],
+      "tags": [
+        "Worksheets",
+        "Printables",
+        "Activities",
+        "Centers",
+        "Other (Special education)"
+      ],
+      "pages": 13,
+      "answer_key": "Included",
+      "description": "Track IEP goal mastery effortlessly with this 10-probe Main Idea & Supporting Key Details progress monitoring pack designed for special education, RTI/MTSS, and targeted academic intervention (Grades 3-6). Every single no-prep printable probe includes all four question types\u2014multiple choice, true/false, fill-in-the-blank, and open-ended response\u2014plus a 10-trial IEP data tracking sheet and complete answer keys.\n\nWhat's Included (13 No-Prep Print-Friendly Pages):\n- Page 1: Teacher Directions, De-Identified IEP Goal Template & 10-Probe Data Tracking Sheet\n- Pages 2-11: 10 Distinct, Parallel Progress Monitoring Probes (Probe #1 through Probe #10)\n- Pages 12-13: Complete Answer Keys & Open-Ended Scoring Guides for all 10 probes\n\nSearch Keywords: main idea and key details progress monitoring, IEP reading goals grades 3-6, special education comprehension worksheets, RTI MTSS intervention, multiple choice true false fill in the blank open ended, data sheet, answer key",
+      "pdf_path": "/workspace/iep-progress-monitoring/pdfs/PM-07_main_idea_supporting_key_details.pdf",
+      "preview_path": "/workspace/iep-progress-monitoring/previews/PM-07_main_idea_supporting_key_details_PREVIEW.pdf",
+      "cover_path": "/workspace/iep-progress-monitoring/covers/PM-07_main_idea_supporting_key_details_COVER.png"
+    },
+    {
+      "pack_id": "PM-08",
+      "title": "5-Sentence Paragraph Writing IEP Progress Monitoring 10 Probes Gr 3-8",
+      "domain": "Writing",
+      "grade_band": "3-8",
+      "price": 4.5,
+      "multiple_license_discount_pct": 90,
+      "tax_code": "Other Digital Goods - No Physical Media",
+      "subjects": [
+        "Writing",
+        "Special Education"
+      ],
+      "tags": [
+        "Worksheets",
+        "Printables",
+        "Activities",
+        "Centers",
+        "Other (Special education)"
+      ],
+      "pages": 13,
+      "answer_key": "Included",
+      "description": "Track IEP goal mastery effortlessly with this 10-probe 5-Sentence Academic Paragraph Writing progress monitoring pack designed for special education, RTI/MTSS, and targeted academic intervention (Grades 3-8). Every single no-prep printable probe includes all four question types\u2014multiple choice, true/false, fill-in-the-blank, and open-ended response\u2014plus a 10-trial IEP data tracking sheet and complete answer keys.\n\nWhat's Included (13 No-Prep Print-Friendly Pages):\n- Page 1: Teacher Directions, De-Identified IEP Goal Template & 10-Probe Data Tracking Sheet\n- Pages 2-11: 10 Distinct, Parallel Progress Monitoring Probes (Probe #1 through Probe #10)\n- Pages 12-13: Complete Answer Keys & Open-Ended Scoring Guides for all 10 probes\n\nSearch Keywords: 5 sentence paragraph progress monitoring, IEP writing goals grades 3-8, special education paragraph writing, graphic organizer sentence starters, multiple choice true false fill in the blank open ended, data sheet, answer key",
+      "pdf_path": "/workspace/iep-progress-monitoring/pdfs/PM-08_5_sentence_academic_paragraph_writing.pdf",
+      "preview_path": "/workspace/iep-progress-monitoring/previews/PM-08_5_sentence_academic_paragraph_writing_PREVIEW.pdf",
+      "cover_path": "/workspace/iep-progress-monitoring/covers/PM-08_5_sentence_academic_paragraph_writing_COVER.png"
+    },
+    {
+      "pack_id": "PM-09",
+      "title": "Revising & Editing Mechanics IEP Progress Monitoring 10 Probes Gr 4-9",
+      "domain": "Writing / Mechanics",
+      "grade_band": "4-9",
+      "price": 4.5,
+      "multiple_license_discount_pct": 90,
+      "tax_code": "Other Digital Goods - No Physical Media",
+      "subjects": [
+        "Grammar",
+        "Special Education"
+      ],
+      "tags": [
+        "Worksheets",
+        "Printables",
+        "Activities",
+        "Centers",
+        "Other (Special education)"
+      ],
+      "pages": 13,
+      "answer_key": "Included",
+      "description": "Track IEP goal mastery effortlessly with this 10-probe Revising & Editing Writing Mechanics progress monitoring pack designed for special education, RTI/MTSS, and targeted academic intervention (Grades 4-9). Every single no-prep printable probe includes all four question types\u2014multiple choice, true/false, fill-in-the-blank, and open-ended response\u2014plus a 10-trial IEP data tracking sheet and complete answer keys.\n\nWhat's Included (13 No-Prep Print-Friendly Pages):\n- Page 1: Teacher Directions, De-Identified IEP Goal Template & 10-Probe Data Tracking Sheet\n- Pages 2-11: 10 Distinct, Parallel Progress Monitoring Probes (Probe #1 through Probe #10)\n- Pages 12-13: Complete Answer Keys & Open-Ended Scoring Guides for all 10 probes\n\nSearch Keywords: revising and editing progress monitoring, IEP writing mechanics goals, grammar capitalization punctuation spelling worksheets, grades 4-9 special education, multiple choice true false fill in the blank open ended, data sheet, answer key",
+      "pdf_path": "/workspace/iep-progress-monitoring/pdfs/PM-09_revising_editing_writing_mechanics.pdf",
+      "preview_path": "/workspace/iep-progress-monitoring/previews/PM-09_revising_editing_writing_mechanics_PREVIEW.pdf",
+      "cover_path": "/workspace/iep-progress-monitoring/covers/PM-09_revising_editing_writing_mechanics_COVER.png"
+    },
+    {
+      "pack_id": "PM-10",
+      "title": "Word Problem Operations IEP Progress Monitoring 10 Probes & Key Gr 2-5",
+      "domain": "Math",
+      "grade_band": "2-5",
+      "price": 4.5,
+      "multiple_license_discount_pct": 90,
+      "tax_code": "Other Digital Goods - No Physical Media",
+      "subjects": [
+        "Word Problems",
+        "Special Education"
+      ],
+      "tags": [
+        "Worksheets",
+        "Printables",
+        "Activities",
+        "Centers",
+        "Other (Special education)"
+      ],
+      "pages": 13,
+      "answer_key": "Included",
+      "description": "Track IEP goal mastery effortlessly with this 10-probe Word Problem Operation Selection progress monitoring pack designed for special education, RTI/MTSS, and targeted academic intervention (Grades 2-5). Every single no-prep printable probe includes all four question types\u2014multiple choice, true/false, fill-in-the-blank, and open-ended response\u2014plus a 10-trial IEP data tracking sheet and complete answer keys.\n\nWhat's Included (13 No-Prep Print-Friendly Pages):\n- Page 1: Teacher Directions, De-Identified IEP Goal Template & 10-Probe Data Tracking Sheet\n- Pages 2-11: 10 Distinct, Parallel Progress Monitoring Probes (Probe #1 through Probe #10)\n- Pages 12-13: Complete Answer Keys & Open-Ended Scoring Guides for all 10 probes\n\nSearch Keywords: word problem operation selection progress monitoring, IEP math goals grades 2-5, addition subtraction multiplication division word problems, special education RTI MTSS, multiple choice true false fill in the blank open ended, data sheet, answer key",
+      "pdf_path": "/workspace/iep-progress-monitoring/pdfs/PM-10_word_problem_operation_selection.pdf",
+      "preview_path": "/workspace/iep-progress-monitoring/previews/PM-10_word_problem_operation_selection_PREVIEW.pdf",
+      "cover_path": "/workspace/iep-progress-monitoring/covers/PM-10_word_problem_operation_selection_COVER.png"
+    },
+    {
+      "pack_id": "PM-11",
+      "title": "Multi-Quantity Word Problems IEP Progress Monitoring 10 Probes Gr 6-10",
+      "domain": "Math",
+      "grade_band": "6-10",
+      "price": 4.5,
+      "multiple_license_discount_pct": 90,
+      "tax_code": "Other Digital Goods - No Physical Media",
+      "subjects": [
+        "Word Problems",
+        "Special Education"
+      ],
+      "tags": [
+        "Worksheets",
+        "Printables",
+        "Activities",
+        "Centers",
+        "Other (Special education)"
+      ],
+      "pages": 13,
+      "answer_key": "Included",
+      "description": "Track IEP goal mastery effortlessly with this 10-probe Multi-Quantity Real-World Word Problems progress monitoring pack designed for special education, RTI/MTSS, and targeted academic intervention (Grades 6-10). Every single no-prep printable probe includes all four question types\u2014multiple choice, true/false, fill-in-the-blank, and open-ended response\u2014plus a 10-trial IEP data tracking sheet and complete answer keys.\n\nWhat's Included (13 No-Prep Print-Friendly Pages):\n- Page 1: Teacher Directions, De-Identified IEP Goal Template & 10-Probe Data Tracking Sheet\n- Pages 2-11: 10 Distinct, Parallel Progress Monitoring Probes (Probe #1 through Probe #10)\n- Pages 12-13: Complete Answer Keys & Open-Ended Scoring Guides for all 10 probes\n\nSearch Keywords: multi-quantity word problems progress monitoring, multi-step real world math IEP goals, grades 6-10 special education math, wages rates budgets worksheets, multiple choice true false fill in the blank open ended, data sheet, answer key",
+      "pdf_path": "/workspace/iep-progress-monitoring/pdfs/PM-11_multi_quantity_real_world_word_problems.pdf",
+      "preview_path": "/workspace/iep-progress-monitoring/previews/PM-11_multi_quantity_real_world_word_problems_PREVIEW.pdf",
+      "cover_path": "/workspace/iep-progress-monitoring/covers/PM-11_multi_quantity_real_world_word_problems_COVER.png"
+    },
+    {
+      "pack_id": "PM-12",
+      "title": "Integer Word Problems IEP Progress Monitoring 10 Probes & Key Gr 6-8",
+      "domain": "Math",
+      "grade_band": "6-8",
+      "price": 4.5,
+      "multiple_license_discount_pct": 90,
+      "tax_code": "Other Digital Goods - No Physical Media",
+      "subjects": [
+        "Numbers",
+        "Special Education"
+      ],
+      "tags": [
+        "Worksheets",
+        "Printables",
+        "Activities",
+        "Centers",
+        "Other (Special education)"
+      ],
+      "pages": 13,
+      "answer_key": "Included",
+      "description": "Track IEP goal mastery effortlessly with this 10-probe Real-World Multi-Step Integer Problems progress monitoring pack designed for special education, RTI/MTSS, and targeted academic intervention (Grades 6-8). Every single no-prep printable probe includes all four question types\u2014multiple choice, true/false, fill-in-the-blank, and open-ended response\u2014plus a 10-trial IEP data tracking sheet and complete answer keys.\n\nWhat's Included (13 No-Prep Print-Friendly Pages):\n- Page 1: Teacher Directions, De-Identified IEP Goal Template & 10-Probe Data Tracking Sheet\n- Pages 2-11: 10 Distinct, Parallel Progress Monitoring Probes (Probe #1 through Probe #10)\n- Pages 12-13: Complete Answer Keys & Open-Ended Scoring Guides for all 10 probes\n\nSearch Keywords: integer word problems progress monitoring, positive and negative integers IEP goals, grades 6-8 special education math, number line models, multiple choice true false fill in the blank open ended, data sheet, answer key",
+      "pdf_path": "/workspace/iep-progress-monitoring/pdfs/PM-12_real_world_multi_step_integer_problems.pdf",
+      "preview_path": "/workspace/iep-progress-monitoring/previews/PM-12_real_world_multi_step_integer_problems_PREVIEW.pdf",
+      "cover_path": "/workspace/iep-progress-monitoring/covers/PM-12_real_world_multi_step_integer_problems_COVER.png"
+    },
+    {
+      "pack_id": "PM-13",
+      "title": "Fraction Operations IEP Progress Monitoring 10 Probes & Answer Key Gr 5-8",
+      "domain": "Math",
+      "grade_band": "5-8",
+      "price": 4.5,
+      "multiple_license_discount_pct": 90,
+      "tax_code": "Other Digital Goods - No Physical Media",
+      "subjects": [
+        "Fractions",
+        "Special Education"
+      ],
+      "tags": [
+        "Worksheets",
+        "Printables",
+        "Activities",
+        "Centers",
+        "Other (Special education)"
+      ],
+      "pages": 13,
+      "answer_key": "Included",
+      "description": "Track IEP goal mastery effortlessly with this 10-probe Fraction Operations (Like & Unlike) progress monitoring pack designed for special education, RTI/MTSS, and targeted academic intervention (Grades 5-8). Every single no-prep printable probe includes all four question types\u2014multiple choice, true/false, fill-in-the-blank, and open-ended response\u2014plus a 10-trial IEP data tracking sheet and complete answer keys.\n\nWhat's Included (13 No-Prep Print-Friendly Pages):\n- Page 1: Teacher Directions, De-Identified IEP Goal Template & 10-Probe Data Tracking Sheet\n- Pages 2-11: 10 Distinct, Parallel Progress Monitoring Probes (Probe #1 through Probe #10)\n- Pages 12-13: Complete Answer Keys & Open-Ended Scoring Guides for all 10 probes\n\nSearch Keywords: fraction operations progress monitoring, add subtract multiply divide fractions IEP goals, like unlike denominators grades 5-8, special education math RTI MTSS, multiple choice true false fill in the blank open ended, data sheet, answer key",
+      "pdf_path": "/workspace/iep-progress-monitoring/pdfs/PM-13_fraction_operations_like_unlike.pdf",
+      "preview_path": "/workspace/iep-progress-monitoring/previews/PM-13_fraction_operations_like_unlike_PREVIEW.pdf",
+      "cover_path": "/workspace/iep-progress-monitoring/covers/PM-13_fraction_operations_like_unlike_COVER.png"
+    },
+    {
+      "pack_id": "PM-14",
+      "title": "Number Sequencing & Skip Counting IEP Progress Monitoring 10 Probes K-3",
+      "domain": "Math",
+      "grade_band": "K-3",
+      "price": 4.5,
+      "multiple_license_discount_pct": 90,
+      "tax_code": "Other Digital Goods - No Physical Media",
+      "subjects": [
+        "Numbers",
+        "Special Education"
+      ],
+      "tags": [
+        "Worksheets",
+        "Printables",
+        "Activities",
+        "Centers",
+        "Other (Special education)"
+      ],
+      "pages": 13,
+      "answer_key": "Included",
+      "description": "Track IEP goal mastery effortlessly with this 10-probe Number Sequencing & Skip-Counting progress monitoring pack designed for special education, RTI/MTSS, and targeted academic intervention (Grades K-3). Every single no-prep printable probe includes all four question types\u2014multiple choice, true/false, fill-in-the-blank, and open-ended response\u2014plus a 10-trial IEP data tracking sheet and complete answer keys.\n\nWhat's Included (13 No-Prep Print-Friendly Pages):\n- Page 1: Teacher Directions, De-Identified IEP Goal Template & 10-Probe Data Tracking Sheet\n- Pages 2-11: 10 Distinct, Parallel Progress Monitoring Probes (Probe #1 through Probe #10)\n- Pages 12-13: Complete Answer Keys & Open-Ended Scoring Guides for all 10 probes\n\nSearch Keywords: number sequencing skip counting progress monitoring, counting by 2s 5s 10s IEP goals, K-3 special education math, RTI MTSS printables, multiple choice true false fill in the blank open ended, data sheet, answer key",
+      "pdf_path": "/workspace/iep-progress-monitoring/pdfs/PM-14_number_sequencing_skip_counting.pdf",
+      "preview_path": "/workspace/iep-progress-monitoring/previews/PM-14_number_sequencing_skip_counting_PREVIEW.pdf",
+      "cover_path": "/workspace/iep-progress-monitoring/covers/PM-14_number_sequencing_skip_counting_COVER.png"
+    },
+    {
+      "pack_id": "PM-15",
+      "title": "Resisting Peer Pressure SEL IEP Progress Monitoring 10 Probes Gr 5-10",
+      "domain": "SEL / Responsible Decision Making",
+      "grade_band": "5-10",
+      "price": 4.5,
+      "multiple_license_discount_pct": 90,
+      "tax_code": "Other Digital Goods - No Physical Media",
+      "subjects": [
+        "Social Emotional Learning",
+        "Special Education"
+      ],
+      "tags": [
+        "Worksheets",
+        "Printables",
+        "Activities",
+        "Centers",
+        "Other (Special education)"
+      ],
+      "pages": 13,
+      "answer_key": "Included",
+      "description": "Track IEP goal mastery effortlessly with this 10-probe Resisting Negative Peer Pressure (SEL) progress monitoring pack designed for special education, RTI/MTSS, and targeted academic intervention (Grades 5-10). Every single no-prep printable probe includes all four question types\u2014multiple choice, true/false, fill-in-the-blank, and open-ended response\u2014plus a 10-trial IEP data tracking sheet and complete answer keys.\n\nWhat's Included (13 No-Prep Print-Friendly Pages):\n- Page 1: Teacher Directions, De-Identified IEP Goal Template & 10-Probe Data Tracking Sheet\n- Pages 2-11: 10 Distinct, Parallel Progress Monitoring Probes (Probe #1 through Probe #10)\n- Pages 12-13: Complete Answer Keys & Open-Ended Scoring Guides for all 10 probes\n\nSearch Keywords: resisting negative peer pressure progress monitoring, SEL IEP goals responsible decision making, refusal skills worksheets grades 5-10, special education counseling RTI MTSS, multiple choice true false fill in the blank open ended, data sheet, answer key",
+      "pdf_path": "/workspace/iep-progress-monitoring/pdfs/PM-15_resisting_negative_peer_pressure_sel.pdf",
+      "preview_path": "/workspace/iep-progress-monitoring/previews/PM-15_resisting_negative_peer_pressure_sel_PREVIEW.pdf",
+      "cover_path": "/workspace/iep-progress-monitoring/covers/PM-15_resisting_negative_peer_pressure_sel_COVER.png"
+    }
+  ]
+}

@@ -1,0 +1,282 @@
+{
+  "generated_date": "2026-12-19",
+  "privacy_statement": "100% de-identified in compliance with FERPA. All student names, initials, DOBs, IDs, case numbers, and school/district identifiers have been removed.",
+  "sources_found": {
+    "goal_banks_google_drive": [
+      {
+        "title": "Middle School Reading Goal Bank",
+        "domain": "Reading Comprehension",
+        "grade_band": "6-8",
+        "approx_goals": 19
+      },
+      {
+        "title": "Middle School Writing Goal Bank",
+        "domain": "Writing",
+        "grade_band": "6-8",
+        "approx_goals": 62
+      },
+      {
+        "title": "Middle School Math Goal Bank",
+        "domain": "Math",
+        "grade_band": "6-8",
+        "approx_goals": 134
+      },
+      {
+        "title": "ES K-2 Reading Goals",
+        "domain": "Reading Comprehension",
+        "grade_band": "K-2",
+        "approx_goals": 29
+      },
+      {
+        "title": "ES (K-2) Writing Goal Bank",
+        "domain": "Writing",
+        "grade_band": "K-2",
+        "approx_goals": 29
+      },
+      {
+        "title": "ES Writing Goal Bank",
+        "domain": "Writing",
+        "grade_band": "3-5",
+        "approx_goals": 60
+      },
+      {
+        "title": "ES (Kinder to 2nd) Math Goal Bank",
+        "domain": "Math",
+        "grade_band": "K-2",
+        "approx_goals": 42
+      },
+      {
+        "title": "ES (3rd to 5th) Math Goal Bank",
+        "domain": "Math",
+        "grade_band": "3-5",
+        "approx_goals": 42
+      },
+      {
+        "title": "HS Reading Comprehension Goal Bank",
+        "domain": "Reading Comprehension",
+        "grade_band": "9-12",
+        "approx_goals": 15
+      },
+      {
+        "title": "HS Writing Goal Bank",
+        "domain": "Writing",
+        "grade_band": "9-12",
+        "approx_goals": 40
+      },
+      {
+        "title": "HS Math Goal Bank",
+        "domain": "Math",
+        "grade_band": "9-12",
+        "approx_goals": 50
+      },
+      {
+        "title": "Vocational Goal Bank list",
+        "domain": "Vocational / Study Skills",
+        "grade_band": "6-12",
+        "approx_goals": 12
+      }
+    ],
+    "recent_proposed_ieps_fall_2026": [
+      {
+        "anonymized_source": "Recent Proposed IEP #1 (Oct 2026)",
+        "domains": [
+          "Reading Comprehension",
+          "Writing",
+          "Calculation",
+          "Assignment Completion",
+          "Behavior"
+        ]
+      },
+      {
+        "anonymized_source": "Recent Proposed IEP #2 (Oct 2026)",
+        "domains": [
+          "Reading Comprehension (WH-Questions)",
+          "Math Word Problems",
+          "Writing (5-Sentence Paragraph)",
+          "Expressive Sequencing",
+          "Transitions"
+        ]
+      },
+      {
+        "anonymized_source": "Recent Proposed IEP #3 (Oct 2026)",
+        "domains": [
+          "Reading Comprehension (Explicit/Implicit Evidence)",
+          "Multi-Quantity Word Problems",
+          "SEL / Responsible Decision Making"
+        ]
+      },
+      {
+        "anonymized_source": "Recent Proposed IEP #4 (Oct 2026)",
+        "domains": [
+          "Behavior Transitions",
+          "Safety Awareness",
+          "Task Engagement"
+        ]
+      },
+      {
+        "anonymized_source": "Recent Proposed IEP #5 (Sep 2026)",
+        "domains": [
+          "Vocabulary Acquisition",
+          "Writing Revision & Editing",
+          "Multi-Step Integer Problems"
+        ]
+      },
+      {
+        "anonymized_source": "Recent Proposed IEP #6 (Sep 2026)",
+        "domains": [
+          "Reading Comprehension (Complex Character/Plot/Theme)",
+          "Transition/Vocational"
+        ]
+      }
+    ]
+  },
+  "wave_1_generated_goals": [
+    {
+      "pack_id": "PM-01",
+      "source": "Recent Proposed IEP #1 (Oct 2026)",
+      "domain": "Reading Comprehension",
+      "grade_band": "6-10",
+      "skill_target": "Determining Central Idea and Analyzing Development Through Key Details",
+      "criteria": "80% accuracy across 4 of 5 trials",
+      "deidentified_goal": "By ___/___/20___, with checks for understanding, graphic organizers, and guided annotations, _______________ will determine the central idea of an informational or literary text and analyze how it emerges and is shaped by specific details with at least 80% accuracy across 4 out of 5 progress monitoring probes."
+    },
+    {
+      "pack_id": "PM-02",
+      "source": "Recent Proposed IEP #2 (Oct 2026)",
+      "domain": "Reading Comprehension",
+      "grade_band": "2-5",
+      "skill_target": "Answering Who, What, When, Where, and Why Comprehension Questions",
+      "criteria": "85% accuracy in 4 of 5 opportunities",
+      "deidentified_goal": "By ___/___/20___, given a grade-level or instructional-level short story read independently or aloud, _______________ will accurately answer who, what, when, where, and why comprehension questions with at least 85% accuracy in 4 out of 5 opportunities."
+    },
+    {
+      "pack_id": "PM-03",
+      "source": "Recent Proposed IEP #3 (Oct 2026)",
+      "domain": "Reading Comprehension",
+      "grade_band": "5-9",
+      "skill_target": "Citing Explicit and Implicit Text Evidence",
+      "criteria": "80% accuracy (4/5 questions) across 3 of 4 assessments",
+      "deidentified_goal": "By ___/___/20___, given a modified independent-level literary text and questions about explicit or implicit details, _______________ will identify and write the specific detail from the text that answers each question with at least 80% accuracy (4 out of 5 questions) on 3 out of 4 progress monitoring assessments."
+    },
+    {
+      "pack_id": "PM-04",
+      "source": "Recent Proposed IEP #5 (Sep 2026)",
+      "domain": "Reading / Vocabulary",
+      "grade_band": "5-9",
+      "skill_target": "Vocabulary Acquisition, Context Clues & Word Impact",
+      "criteria": "80% accuracy across 4 of 5 opportunities",
+      "deidentified_goal": "By ___/___/20___, after reading grade-level literary and informational texts with word banks or sentence frames as needed, _______________ will determine the meaning of unfamiliar words and phrases using context clues, explain how they impact meaning, and use target words accurately in written responses with at least 80% accuracy."
+    },
+    {
+      "pack_id": "PM-05",
+      "source": "Recent Proposed IEP #6 (Sep 2026)",
+      "domain": "Reading Comprehension",
+      "grade_band": "7-10",
+      "skill_target": "Analyzing Character Development, Motivation, Plot & Theme",
+      "criteria": "80% accuracy across 4 of 5 opportunities",
+      "deidentified_goal": "By ___/___/20___, given a short narrative passage with graphic organizers as needed, _______________ will analyze how characters with distinct or conflicting motivations develop over the course of a text, interact with others, and advance the plot or theme with at least 80% accuracy."
+    },
+    {
+      "pack_id": "PM-06",
+      "source": "Middle School Reading Goal Bank",
+      "domain": "Reading Comprehension",
+      "grade_band": "6-8",
+      "skill_target": "Literal and Inferential Text-Based Comprehension Questions",
+      "criteria": "80% accuracy during 2 of 3 trials",
+      "deidentified_goal": "By ___/___/20___, given an instructional-level passage and accommodations as needed, _______________ will answer literal and inference-based text comprehension questions with at least 80% accuracy during 2 out of 3 consecutive progress monitoring trials."
+    },
+    {
+      "pack_id": "PM-07",
+      "source": "ES K-2 & MS Reading Goal Banks",
+      "domain": "Reading Comprehension",
+      "grade_band": "3-6",
+      "skill_target": "Identifying Main Idea and Supporting Key Details",
+      "criteria": "80% accuracy across 4 of 5 trials",
+      "deidentified_goal": "By ___/___/20___, after reading an instructional-level informational text, _______________ will identify the main idea and at least 2-3 supporting key details with at least 80% accuracy across 4 out of 5 opportunities."
+    },
+    {
+      "pack_id": "PM-08",
+      "source": "Recent Proposed IEP #2 (Oct 2026) & MS Writing Goal Bank",
+      "domain": "Writing",
+      "grade_band": "3-8",
+      "skill_target": "Writing a Structured 5-Sentence Academic Paragraph",
+      "criteria": "80% accuracy on rubric across 4 of 5 trials",
+      "deidentified_goal": "By ___/___/20___, given sentence starters and a graphic organizer, _______________ will write a clear, coherent 5-sentence academic paragraph including a topic sentence, 3 supporting detail sentences, and a concluding sentence with at least 80% accuracy on a writing rubric."
+    },
+    {
+      "pack_id": "PM-09",
+      "source": "Recent Proposed IEP #5 (Sep 2026)",
+      "domain": "Writing / Mechanics",
+      "grade_band": "4-9",
+      "skill_target": "Revising & Editing Grammar, Capitalization, Punctuation, and Spelling",
+      "criteria": "80%+ error correction (<=3 errors remaining) across 4 of 5 trials",
+      "deidentified_goal": "By ___/___/20___, when given a draft paragraph and an editing checklist, _______________ will revise and edit writing by applying correct grammar, capitalization, punctuation, and spelling, correcting at least 80% of errors and producing a final draft with no more than 3 errors."
+    },
+    {
+      "pack_id": "PM-10",
+      "source": "Recent Proposed IEP #2 (Oct 2026)",
+      "domain": "Math",
+      "grade_band": "2-5",
+      "skill_target": "Selecting the Correct Operation and Solving Word Problems",
+      "criteria": "80% accuracy (<=2 prompts) in 4 of 5 opportunities",
+      "deidentified_goal": "By ___/___/20___, given a visual organizer and a math word problem, _______________ will select the correct operation (+, -, x, /), write the matching equation, and solve the problem with at least 80% accuracy and no more than 2 prompts in 4 out of 5 opportunities."
+    },
+    {
+      "pack_id": "PM-11",
+      "source": "Recent Proposed IEP #3 (Oct 2026)",
+      "domain": "Math",
+      "grade_band": "6-10",
+      "skill_target": "Multi-Quantity Real-World Word Problems (Wages, Rates, Totals)",
+      "criteria": "80% accuracy across 3 of 4 assessments",
+      "deidentified_goal": "By ___/___/20___, given a real-world word problem involving at least three quantities (e.g., hourly wage, hours worked, sales/expenses) and a question requiring an intermediate calculation, _______________ will identify the required operations and solve accurately with at least 80% accuracy."
+    },
+    {
+      "pack_id": "PM-12",
+      "source": "Recent Proposed IEP #5 (Sep 2026)",
+      "domain": "Math",
+      "grade_band": "6-8",
+      "skill_target": "Real-World and Multi-Step Integer Problems Using Visual Models",
+      "criteria": "85% accuracy across 4 of 5 opportunities",
+      "deidentified_goal": "By ___/___/20___, when given real-world and multi-step problems involving positive and negative integers, _______________ will represent and solve problems using number lines, equations, and written explanations with at least 85% accuracy."
+    },
+    {
+      "pack_id": "PM-13",
+      "source": "Middle School Math Goal Bank",
+      "domain": "Math",
+      "grade_band": "5-8",
+      "skill_target": "Fraction Operations with Like and Unlike Denominators",
+      "criteria": "80% accuracy across 3 of 4 trials",
+      "deidentified_goal": "By ___/___/20___, given computation and real-world problems involving addition, subtraction, multiplication, and division of fractions with like and unlike denominators, _______________ will solve accurately with at least 80% accuracy across 3 out of 4 trials."
+    },
+    {
+      "pack_id": "PM-14",
+      "source": "ES (K-2 & 3-5) Math Goal Banks",
+      "domain": "Math",
+      "grade_band": "K-3",
+      "skill_target": "Number Sequencing and Skip-Counting Patterns (1s, 2s, 5s, 10s)",
+      "criteria": "80% accuracy in 4 of 5 opportunities",
+      "deidentified_goal": "By ___/___/20___, given a number line or number sequence from 1 to 100, _______________ will place numbers in sequential order and extend number patterns counting by 1s, 2s, 5s, and 10s with at least 80% accuracy in 4 out of 5 opportunities."
+    },
+    {
+      "pack_id": "PM-15",
+      "source": "Recent Proposed IEP #3 (Oct 2026)",
+      "domain": "SEL / Responsible Decision Making",
+      "grade_band": "5-10",
+      "skill_target": "Identifying and Resisting Negative Peer Pressure",
+      "criteria": "80% accuracy (identify 3 refusal strategies) across 4 of 5 scenarios",
+      "deidentified_goal": "By ___/___/20___, given a social scenario involving peer pressure and an anchor chart of refusal strategies, _______________ will distinguish positive vs. negative peer pressure and identify at least 3 appropriate ways to resist negative peer pressure with at least 80% accuracy."
+    }
+  ],
+  "wave_2_queued_goal_categories": [
+    "Middle School Math Goal Bank: Converting Fractions/Rational Numbers to Decimals (Long Division)",
+    "Middle School Math Goal Bank: Ratios, Proportions, Unit Rates & Percentages",
+    "Middle School Math Goal Bank: One-Step & Two-Step Algebraic Equations",
+    "Middle School Writing Goal Bank: Argumentative / Opinion Essays with Claim & Counterclaim",
+    "Middle School Writing Goal Bank: Informational / Explanatory Essays with Text Citations",
+    "ES Writing Goal Bank (K-5): Opinion, Narrative, and Informative Writing with Graphic Organizers",
+    "HS Reading Comprehension Goal Bank: Author's Purpose, Rhetoric & Informational Synthesis",
+    "HS Math Goal Bank: Linear Functions, Slope-Intercept & Systems of Equations",
+    "Vocational Goal Bank: Assignment Completion, Daily Agenda Management & Self-Advocacy Tracking",
+    "Recent IEP Behavioral / Expressive Goals: 4-Step Flow Map Expressive Retell (First/Then/Next/Finally) & Visual Schedule Transitions"
+  ]
+}
